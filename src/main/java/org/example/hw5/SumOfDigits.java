@@ -1,22 +1,6 @@
 package org.example.hw5;
 
 public class SumOfDigits {
-    public static void main(String[] args) {
-        System.out.println(sumOfDigits(8765));
-        System.out.println(sumOfDigits(123));
-        System.out.println(sumOfDigits(7));
-        System.out.println(sumOfDigits(0));
-        System.out.println(sumOfDigits(1000));
-        System.out.println(sumOfDigits(999));
-        System.out.println(sumOfDigits(-123));
-        System.out.println(sumOfDigits(10));
-        System.out.println(sumOfDigits(505));
-        System.out.println(sumOfDigits(99));
-        System.out.println(sumOfDigits(-5));
-        System.out.println(sumOfDigits(2147483647));
-        System.out.println(sumOfDigits(-2147483648));
-    }
-
     public static int sumOfDigits(int n) {
 //    for(int n=0;n>0;){
 //        int digit=n%10;

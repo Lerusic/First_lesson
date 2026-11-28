@@ -12,7 +12,14 @@ public class Temperature_Converter {
         System.out.println("Expected true.Result:" + (temperatureConverter(-273.15).compareTo(new BigDecimal(-459.67))));
         System.out.println("Expected true.Result:" + (temperatureConverter(-274).compareTo(new BigDecimal(32.0))));
     }
-    public static BigDecimal temperatureConverter(double temperature){
-        return new BigDecimal(temperature* 1.8+ 32);
+
+    //    public static BigDecimal temperatureConverter(double temperature){
+//        return new BigDecimal(temperature* 1.8+ 32);
+//    }
+//}
+    static BigDecimal temperatureConverter(double temperature) {
+        return BigDecimal.valueOf(temperature)
+                .multiply(BigDecimal.valueOf(1.8))
+                .add(BigDecimal.valueOf(32));
     }
 }
