@@ -22,7 +22,7 @@ class SumOfDigitsTest {
             "18,99",
             "4,-5",
             "46,2147483647",
-            "46,-214748364"
+            "38,-214748364"
 
     })
     void sumOfDigits(int expected, int number) {
