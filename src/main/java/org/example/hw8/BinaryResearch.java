@@ -1,16 +1,6 @@
 package org.example.hw8;
 
 public class BinaryResearch {
-    public static void main(String[] args) {
-        System.out.println(binarySearch(new int[]{1, 3, 5, 7, 9}, 1));
-        System.out.println(binarySearch(new int[]{1, 3, 5, 7, 9}, 9));
-        System.out.println(binarySearch(new int[]{1, 3, 5, 7, 9}, 5));
-        System.out.println(binarySearch(new int[]{1, 3, 5, 7, 9}, 4));
-        System.out.println(binarySearch(new int[]{1, 3, 5, 7, 9}, 0));
-        System.out.println(binarySearch(new int[]{1, 3, 5, 7, 9}, 10));
-        System.out.println(binarySearch(new int[]{5}, 5));
-        System.out.println(binarySearch(new int[]{}, 5));
-    }
 
     public static int binarySearch(int[] a, int target) {
         int low = 0;

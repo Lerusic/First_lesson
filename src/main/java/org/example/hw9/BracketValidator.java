@@ -5,13 +5,6 @@ import java.util.Arrays;
 import java.util.*;
 
 public class BracketValidator {
-    public static void main(String[] args) {
-        System.out.println(isValid("([]{})"));
-        System.out.println(isValid("(a+b)*[c]"));
-        System.out.println(isValid("(]"));
-        System.out.println(isValid("("));
-        System.out.println(isValid(")"));
-    }
 
     public static boolean isValid(String s) {
         Deque<Character> sign = new ArrayDeque<>();

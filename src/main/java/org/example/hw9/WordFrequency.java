@@ -6,13 +6,6 @@ import java.util.Map;
 
 
 public class WordFrequency {
-    public static void main(String[] args) {
-        System.out.println(countWords(" The cat, and the hat ! "));
-        System.out.println(countWords(" Hi hi "));
-        System.out.println(countWords(""));
-        System.out.println(countWords("Școala e bună, școala!"));
-
-    }
 
     public static Map<String, Integer> countWords(String text) {
         Map<String, Integer> frequency = new HashMap<>();
