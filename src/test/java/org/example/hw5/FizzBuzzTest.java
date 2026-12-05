@@ -12,20 +12,20 @@ class FizzBuzzTest {
     @ParameterizedTest(name = "{0} -> {1}")
     @CsvSource(
             {
-                    "Fizz, 1",
+                    "1, 1",
                     "Fizz, 3",
-                    "Fizz, 5",
-                    "Fizz, 15",
-                    "Fizz, 30",
-                    "Fizz, 98",
-                    "Fizz, 2",
+                    "Buzz, 5",
+                    "FizzBuzz, 15",
+                    "FizzBuzz, 30",
+                    "98, 98",
+                    "2, 2",
                     "Fizz, 9",
-                    "Fizz, 25",
-                    "Fizz, 45",
-                    "Fizz, 13",
-                    "Fizz, 100",
-                    "Fizz, 0",
-                    "Fizz, -15",
+                    "Buzz, 25",
+                    "FizzBuzz, 45",
+                    "13, 13",
+                    "Buzz, 100",
+                    "FizzBuzz, 0",
+                    "FizzBuzz, -15",
             }
     )
     void shouldReturnFizzFor3(String expectedResult, int input) {
